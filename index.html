@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f6f2e7">
+<meta name="description" content="John Nyamogo Omolo — mechatronic engineering, digital twins, real-to-sim development and computational engineering. Selected projects and technical practice.">
+<title>John Omolo — Engineering Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script src="script.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#content">Skip to content</a>
+<header class="site-header">
+  <div class="progress" aria-hidden="true"></div>
+  <div class="nav-inner">
+    <a class="identity" href="#top"><span class="monogram" aria-hidden="true">JO.</span><span>John Omolo<small>Engineering portfolio</small></span></a>
+    <nav aria-label="Main navigation"><a href="#work">Work</a><a href="#practice">Practice</a><a href="#about">About</a></nav>
+    <a class="nav-contact" href="https://www.linkedin.com/in/john-omolo/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+  </div>
+</header>
+<main id="content">
+  <section class="hero shell" id="top">
+    <div class="hero-copy">
+      <div class="micro hero-meta"><span>John Nyamogo Omolo</span><span>Kenya</span></div>
+      <h1>Engineering the<br>physical and<br><em>the virtual.</em></h1>
+      <div class="hero-bottom"><p>I'm a mechatronic engineer and XR developer working across industrial simulation, computational analysis and intelligent systems.</p><a class="button dark" href="#work">Explore my work <span class="down" aria-hidden="true">↓</span></a></div>
+    </div>
+    <a class="hero-media" href="https://youtu.be/fysZabqsY-o" target="_blank" rel="noopener noreferrer" aria-label="Watch the Festo digital twin project on YouTube">
+      <div class="video-art">
+        <div class="machine" aria-hidden="true"><div class="mag m1"><i></i><i></i><i></i></div><div class="mag m2"><i></i><i></i><i></i></div><div class="mag m3"><i></i><i></i><i></i></div><div class="belt"><span></span><span></span><span></span></div><div class="base"></div></div>
+        <div class="technical-label">Festo distribution station<br>Conceptual illustration</div>
+        <img src="https://i.ytimg.com/vi/fysZabqsY-o/hqdefault.jpg" alt="Thumbnail of the original Festo digital twin project demonstration" onerror="this.hidden=true" fetchpriority="high">
+        <span class="play-icon" aria-hidden="true">▶</span>
+      </div>
+      <div class="media-caption"><span><strong>Festo digital twin</strong><small>SMSCP Level 3 · DeKUT team project</small></span><span class="watch">Watch on YouTube</span></div>
+    </a>
+  </section>
+  <div class="discipline-band"><div class="shell"><span>Digital twins &amp; XR</span><span>Computational engineering</span><span>Industrial automation</span></div></div>
+  <section class="shell featured" id="work">
+    <div class="section-intro reveal"><p class="micro">Selected work</p><h2>From physical equipment<br>to functional simulation.</h2></div>
+    <article class="featured-project reveal">
+      <div class="featured-heading"><div><p class="micro copper">Featured project · Industrial digital twin</p><h3>Festo three-magazine<br>distribution station</h3></div><div class="project-meta"><span>Academic team project</span><span>Dedan Kimathi University of Technology</span><span>Siemens SMSCP Level 3</span></div></div>
+      <div class="feature-body">
+        <div><p class="lead">A working connection between industrial hardware and an immersive virtual environment.</p><p>As part of the DeKUT engineering team, I contributed to a project that brought a Festo distribution station into Unity. The aim was to reproduce the station's operating behavior, not merely its appearance.</p><p>The demonstration spans pneumatic actuation, conveyor movement, sensor feedback, workpiece handling, HMI controls and light-curtain safety tests. Users can interact with a virtual representation through OpenXR hand or controller input.</p><a class="button dark" href="https://youtu.be/fysZabqsY-o" target="_blank" rel="noopener noreferrer">Watch the full demonstration <span aria-hidden="true">▶</span></a></div>
+        <div class="system-diagram"><p class="micro">System architecture</p>
+          <div class="diagram-node"><span class="node-index" aria-hidden="true">P</span><div><strong>Physical station</strong><small>Magazines · pneumatics · conveyor · sensors</small></div></div>
+          <div class="connector"><span></span></div>
+          <div class="diagram-node"><span class="node-index" aria-hidden="true">C</span><div><strong>PLC &amp; HMI</strong><small>Control logic · sequencing · interlocks</small></div></div>
+          <div class="connector"><span></span><em>TCP data mapping</em></div>
+          <div class="diagram-node"><span class="node-index" aria-hidden="true">V</span><div><strong>Unity digital twin</strong><small>Virtual actuators · workpieces · 3D HMI</small></div></div>
+          <div class="connector"><span></span></div>
+          <div class="diagram-node"><span class="node-index" aria-hidden="true">X</span><div><strong>OpenXR interaction</strong><small>Hand tracking and controller input</small></div></div>
+          <p class="diagram-note">Simplified representation of the team's demonstrated system.</p>
+        </div>
+      </div>
+      <div class="evidence-strip"><div><strong>3</strong><span>Distribution magazines</span></div><div><strong>100 ms</strong><span>PLC data polling interval</span></div><div><strong>VR</strong><span>Interactive virtual station</span></div></div>
+      <div class="project-footer"><span class="micro">Technology</span><ul class="inline-list"><li>Unity</li><li>Siemens PLC</li><li>HMI</li><li>OpenXR</li><li>TCP</li><li>CAD</li></ul></div>
+    </article>
+    <div class="other-work">
+      <article class="work-row reveal"><div class="work-type"><span class="micro">Computational engineering</span><span class="project-state">Engineering design project</span></div><div><h3>Pressure relief valve</h3><p>Mechanical design and computational assessment of a pressure-relief valve. The workflow combined machine-design equations, CAD revisions, CFD and FEA to examine flow, pressure and structural response.</p><p class="tools-line">CAD / CFD / FEA / Numerical verification</p></div><div class="work-figure valve-art" role="img" aria-label="Conceptual valve cross-section, not a project result"><div class="valve-body"></div><div class="valve-stem"></div><div class="valve-spring"></div><div class="valve-port"></div><span>Conceptual cross-section</span></div></article>
+      <article class="work-row reveal"><div class="work-type"><span class="micro">Digital twins &amp; XR</span><span class="project-state">Virtual Mechatronics Lab</span></div><div><h3>Automotive XR training</h3><p>Development of immersive training workflows for automotive equipment, using real servicing and assembly procedures to inform component motion, interactive scenes and technical training content.</p><p class="tools-line">Unity / C# / Blender / VR &amp; MR</p></div><div class="work-figure xr-art" role="img" aria-label="Conceptual exploded assembly geometry"><div class="part a"></div><div class="part b"></div><div class="part c"></div><span>Assembly concept</span></div></article>
+      <article class="work-row reveal"><div class="work-type"><span class="micro">Applied AI</span><span class="project-state">Independent development · proof of concept</span></div><div><h3>AI video monitoring</h3><p>Python-based camera monitoring and computer-vision experimentation. The proof of concept explores event detection, detector and vision-language model integration, and evaluation of alert logic and model outputs.</p><p class="tools-line">Python / OpenCV / YOLO / Git</p></div><div class="work-figure vision-art" role="img" aria-label="Illustrative computer vision detection layout, not model output"><div class="vision-outline one"></div><div class="vision-outline two"></div><div class="vision-outline three"></div><span>Detection concept</span></div></article>
+    </div>
+  </section>
+  <section class="practice" id="practice"><div class="shell"><div class="practice-heading reveal"><p class="micro">Technical practice</p><h2>Two disciplines.<br>One engineering mindset.</h2><p>I approach both virtual environments and numerical models with the same priorities: physical plausibility, clear assumptions and verifiable behavior.</p></div>
+    <div class="practice-columns">
+      <article class="practice-col reveal"><p class="micro">Real-to-sim &amp; technical 3D</p><h3>Build environments that behave like the real system.</h3><dl><dt>Geometry &amp; materials</dt><dd>Hard-surface modeling, UV mapping, PBR materials, mesh optimization, FBX / OBJ / glTF / USD.</dd><dt>Real-time interaction</dt><dd>Unity, C#, rigid-body physics, colliders, joints, articulation and XR interfaces.</dd><dt>Functional verification</dt><dd>Equipment behavior, sensing, automation logic, safety and technical training.</dd></dl></article>
+      <article class="practice-col reveal"><p class="micro">Computational engineering &amp; AI</p><h3>Turn engineering questions into testable models.</h3><dl><dt>Scientific computing</dt><dd>Python, NumPy, SciPy, Pandas, Matplotlib and MATLAB/Simulink.</dd><dt>Engineering simulation</dt><dd>Numerical methods, iterative problem solving, mesh generation, solver configuration and result validation.</dd><dt>AI &amp; technical evaluation</dt><dd>PyTorch, OpenCV, YOLO, LLM integration, technical problem formulation, AI output review and mathematical solutions.</dd></dl></article>
+    </div></div></section>
+  <section class="shell about" id="about"><div class="about-left reveal"><p class="micro">About</p><h2>John Nyamogo<br>Omolo.</h2><p class="lead">BSc Mechatronic Engineering</p><p>Dedan Kimathi University of Technology · Second Class Honours (Upper Division)</p><p>Siemens Certified Mechatronic Systems Professional, Associate and Assistant (SITRAIN).</p></div><div class="about-right reveal"><p>My background bridges physical machinery, control systems, scientific programming and real-time simulation. Field engineering and manufacturing placements have shaped the way I think about technical systems: how they operate, how they fail and how their behavior can be verified.</p><p>I'm particularly interested in digital representations that remain grounded in engineering reality, alongside practical applications of computational methods and AI.</p><a class="button dark" href="https://www.linkedin.com/in/john-omolo/" target="_blank" rel="noopener noreferrer">Connect on LinkedIn</a></div></section>
+</main>
+<footer><div class="shell footer-inner"><div><strong>John Omolo.</strong><small>Engineering portfolio · Kenya</small></div><div class="footer-links"><a href="https://www.linkedin.com/in/john-omolo/" target="_blank" rel="noopener noreferrer">LinkedIn</a><a href="https://youtu.be/fysZabqsY-o" target="_blank" rel="noopener noreferrer">YouTube demonstration</a><a href="#top">Back to top</a></div></div></footer>
+</body></html>
